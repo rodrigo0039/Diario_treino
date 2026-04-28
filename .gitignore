@@ -1,0 +1,10 @@
+# Pastas do Sistema
+/vendor/
+.htaccess
+
+# Configurações sensíveis (se você tiver um arquivo de config com senha do banco)
+config.php
+
+# Arquivos de Sistema Operacional
+Thumbs.db
+.DS_Store
